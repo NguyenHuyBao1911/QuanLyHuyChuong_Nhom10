@@ -1,0 +1,18 @@
+BAT DAU NHANH - QUAN LY HUY CHUONG SEA GAMES 33
+
+1. Giai nen file ZIP.
+2. Mo QuanLyHuyChuong.sln bang Visual Studio 2019/2022.
+3. Nhan F5.
+
+Ung dung tu tao database HUYCHUONG va 3 bang khi chay lan dau.
+Khong can chay Database.sql truoc.
+
+Can co .NET desktop development, .NET Framework 4.8 va SQL Server Express LocalDB.
+Neu chua co LocalDB: Visual Studio Installer > Modify > Individual components > SQL Server Express LocalDB.
+
+Phim tat:
+F1 = Them noi dung thi dau
+F2 = Quan ly van dong vien
+F3 = Ghi nhan huy chuong
+
+Xem README.md de biet them chi tiet.
